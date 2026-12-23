@@ -1,6 +1,7 @@
 
 from predict_service import predict
 
+# Values used for all the other fields (you do not type these)
 record = {
     "incident_open_date": "2023-01-27", "affected_capability": "E-Commerce Checkout & Cart",
     "initial_priority": "P2 – High", "customer_channel_impact": "Digital Only",
@@ -45,3 +46,4 @@ for field, hint in ASK:
         record[field] = int(v) if isinstance(record[field], int) else v
 
 print("\nResult:", predict(record))
+

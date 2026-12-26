@@ -47,3 +47,4 @@ for field, hint in ASK:
 
 print("\nResult:", predict(record))
 
+
